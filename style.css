@@ -189,11 +189,7 @@ footer a{
   #featured li {
     width: 46vw;
   }
-  footer {
-    background: red;
-  }
 }
-
 @media screen and (max-width: 400px) {
   #featured li {
     width: 92vw;
